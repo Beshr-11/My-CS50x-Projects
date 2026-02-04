@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Bought
+{% endblock %}
+
+{% block main %}
+  <h2>Purchase complete</h2>
+  <p>Symbol: {{ stock.symbol }}</p>
+  <p>Shares: {{ amount }}</p>
+  <p>Total: {{ "%.2f"|format(total) }}</p>
+  <a href="{{ url_for('index') }}">Back to portfolio</a>
+{% endblock %}

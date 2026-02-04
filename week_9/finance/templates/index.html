@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Home
+{% endblock %}
+
+{% block main %}
+    <div class="mb-3">
+        <h3> money: {{ "%.2f"|format(money) }}$</h3> <h3> networth: {{ "%.2f"|format(networth) }}$</h3>
+    </div>
+
+    <table>
+        <thead>
+            <th>Symbol</th>
+            <th>Price</th>
+            <th>Amount</th>
+            <th>Total</th>
+        </thead>
+        <tbody>
+            {% for owne in ownes %}
+                <tr>
+                    <td>{{ owne.symbol }}</td>
+                    <td>{{ crnt_p[owne.symbol] }}</td>
+                    <td>{{ owne.amount }}</td>
+                    <td>{{ "%.2f"|format(crnt_p[owne.symbol] * owne.amount) }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    quoted
+{% endblock %}
+
+{% block main %}
+    <table>
+        <thead>
+            <th>symbol</th>
+            <th>name</th>
+            <th>price</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{ stock.symbol }}</td>
+                <td>{{ stock.name }}</td>
+                <td>{{ "%.2f"|format(stock.price) }}</td>
+            </tr>
+        </tbody>
+    </table>
+{% endblock %}

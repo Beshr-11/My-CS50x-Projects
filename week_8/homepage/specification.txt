@@ -1,0 +1,18 @@
+<html>
+<link>
+<meta>
+<title>
+<body>
+<div>
+<nav>
+<a>
+<button>
+<span>
+
+font-family
+background-color
+color
+padding
+border
+
+I used JavaScript to add interactivity—handling navigation button clicks, accordion toggles, and dynamic map controls—and Bootstrap to implement a mobile‑first, responsive layout with its grid system and prebuilt components like navbar, cards, and accordion for consistent styling across devices

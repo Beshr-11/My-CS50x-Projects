@@ -1,0 +1,20 @@
+sort1 uses: Bubble Sort
+
+How do you know?:
+in sorted10000.txt take 0.099s, but in reversed10000.txt take 0.243s,
+(there is big different between number so it's near to U(n) and O(n^2)),
+so from those numbers we can know that it's bubble sort.
+
+sort2 uses: Merge Sort
+
+How do you know?:
+in sorted10000.txt take 0.077s, but in reversed10000.txt take 0.104s,
+(there is no big different between number so it's near to 0(nlog(n))),
+so from those numbers we can know that it's Merge sort.
+
+sort3 uses: Selection Sort
+
+How do you know?:
+in sorted10000.txt take 0.167s, but in reversed10000.txt take 0.148s,
+(there is no big different between number so it's near to 0(n^2), and the time that this algorithm take is more then sort2),
+so from those numbers we can know that it's Selection sort.

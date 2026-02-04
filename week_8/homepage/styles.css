@@ -1,0 +1,27 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+}
+
+
+#header {
+    color: navy;
+    padding: 20px;
+}
+
+
+.card {
+    border: 1px solid #ccc;
+    margin: 15px;
+}
+
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+
+section p {
+    line-height: 1.6;
+}

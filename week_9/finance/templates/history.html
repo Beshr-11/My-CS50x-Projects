@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    History
+{% endblock %}
+
+{% block main %}
+    <table>
+        <thead>
+            <th>Date</th>
+            <th>Symbol</th>
+            <th>Name</th>
+            <th>Action</th>
+            <th>Price</th>
+            <th>Amount</th>
+            <th>Total</th>
+        </thead>
+        <tbody>
+            {% for u_h in u_hs %}
+                <tr>
+                    <td>{{ u_h.action_date }}</td>
+                    <td>{{ u_h.symbol }}</td>
+                    <td>{{ u_h.name }}</td>
+                    <td>{{ u_h.action }}</td>
+                    <td>{{ "%.2f"|format(crnt_p[u_h.symbol]) }}</td>
+                    <td>{{ u_h.amount }}</td>
+                    <td>{{ "%.2f"|format(crnt_p[u_h.symbol] * u_h.amount) }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

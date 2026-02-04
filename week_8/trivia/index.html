@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions
+            function check_closer(event)
+            {
+                event.preventDefault(); // Prevent the form from submitting
+
+                var trigger = event.srcElement;
+                if(trigger.value != "Mercury")
+                {
+                    trigger.classList.add("WRONG_BTN");
+                    document.querySelector('#feedback1').innerHTML = 'Incorrect!';
+                }
+                else
+                {
+                    trigger.classList.add("RIGHT_BTN");
+                    document.querySelector('#feedback1').innerHTML = 'Correct!';
+                }
+
+                setTimeout(() => {
+                    window.location.reload();
+                    }, 3000);
+            }
+
+            function check_bigger(event)
+            {
+                event.preventDefault(); // Prevent the form from submitting
+
+                var trigger = event.srcElement;
+                var user_input = document.querySelector('#user_input');
+
+                if(user_input.value != "Jupiter")
+                {
+                    user_input.classList.add("WRONG_BTN");
+                    document.querySelector('#feedback2').innerHTML = 'Incorrect!';
+                }
+                else
+                {
+                    user_input.classList.add("RIGHT_BTN");
+                    document.querySelector('#feedback2').innerHTML = 'Correct!';
+                }
+
+                setTimeout(() => {
+                    window.location.reload();
+                    }, 3000);
+            }
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+
+                <!-- TODO: Add multiple choice question here -->
+                <h3>What planet is closer to the sun? </h3>
+
+                <form>
+                    <button class="BTN" onclick="check_closer(event)"> Mars </button>
+                    <input name="a" class="BTN" type="submit" value="Mars" onclick="check_closer(event)" />
+                    <input name="b" class="BTN" type="submit" value="Ploto" onclick="check_closer(event)" />
+                    <input name="c" class="BTN" type="submit" value="Venus" onclick="check_closer(event)" />
+                    <input name="d" class="BTN" type="submit" value="Mercury" onclick="check_closer(event)" />
+                    <input name="e" class="BTN" type="submit" value="Jupiter" onclick="check_closer(event)" />
+                </form>
+
+                <p id="feedback1"></p>
+
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+
+                <!-- TODO: Add free response question here -->
+                <h3>What is the name of the biggest planet in our solar system?</h3>
+
+                <form>
+                    <input id="user_input" name="Answer" type="text"/>
+                    <input name="f" class="BTN" type="submit" value="Check Answer" onclick="check_bigger(event)" />
+                </form>
+
+                <p id="feedback2"></p>
+
+            </div>
+        </div>
+    </body>
+</html>

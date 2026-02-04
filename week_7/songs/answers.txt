@@ -1,0 +1,8 @@
+ENERGY = 0.65906
+
+VALENCE = 0.484443
+
+The valence of music that the user listened to was average.
+Showing that the user listens to both happy and sad music.
+
+DANCEABILITY = 0.71646
